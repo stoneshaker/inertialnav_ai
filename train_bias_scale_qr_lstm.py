@@ -147,7 +147,7 @@ for ep in range(EPOCHS):
         val_loss = 0
         for xb, yb in val_loader:
             xb, yb = xb.to(device), yb.to(device)
-            val_loss += ((crit(model(xb), yb)*weights_t).mean().item()*xb.size(0)))
+            val_loss += ((crit(model(xb), yb)*weights_t).mean().item()*xb.size(0))
         val_loss /= len(val_ds)
     print(f"Epoch {ep+1:02d}: Train={tr_loss:.6e}  Val={val_loss:.6e}")
 
